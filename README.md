@@ -43,6 +43,13 @@
 # Display commits in the last 5 mins
 `git log --since="5 minutes ago"`
 
+# git command to show git commit in this format
+"* e4e3645 2023-06-10 | Added a comment (HEAD -> main) [John Doe]"
+`git log --format='%h %ad | %s [%an]' --date=short HEAD -1`
+
+# Go back to lastest commit
+`git checkout <master/main>`
+
 # List tags
 `git tag`
 
@@ -107,7 +114,7 @@ OR
 # Verify branch tracking
 `git branch -vv` - literally "branch"
 
-# Add new remot repository
+# Add new remote repository
 `git remote add <remote-name> <url>`
 
 # Push branches to remote
@@ -123,3 +130,6 @@ OR
 # Add bare repo to as a remote to a repository
 `git remote add <name-bare-repo-here> <bare-repo-name>.git`
 `git remote -v`
+
+# Upstream branch: To push the current branch and set the remote as upstream, use
+`git push --set-upstream <bare-repo-name> <master-or-main-or-prod>`
