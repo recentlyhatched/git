@@ -72,10 +72,13 @@
 ## Delete branches/tags pointing to those commits
 1. `git branch -D unwanted-branch`
 2. `git tag -d unwanted-tag`
+
 ## Clear Reflogs
 1. `git reflog expire --expire=now --all` as git keeps logs even for deleted branches - this clears them
+
 ## Run aggressive garbage collection
 1. `git gc --prune=now --aggressive`
+
 ## Verify deleted commits are gone
 1a. `git checkout tag-name` or `git checkout <hash>`
 OR
